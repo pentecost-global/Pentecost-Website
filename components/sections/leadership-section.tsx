@@ -91,6 +91,24 @@ export const DEPARTMENT_LEADS: DepartmentalLead[] = [
     image: "/assets/grace-eloh.jpeg",
     bio: "I serve as the Administrative Lead for Pentecost, overseeing the administration, communication and follow-up that keep the ministry organised and moving forward. I work closely with teams to ensure information is managed effectively and responsibilities are followed through with excellence. My heart is to build strong administrative foundations that support the work of the Holy Spirit and allows the vision of Pentecost to be executed with excellence.",
   },
+  {
+    id: "martins-roberts",
+    name: "Martins Roberts",
+    role: "Pentecost Prayer Lead",
+    badge: "Prayer Lead",
+    responsibility: "Intercession · Prayer Rotas · Spiritual Alignment",
+    image: "/assets/martins-roberts.jpeg",
+    bio: "I serve as the Prayer lead for Pentecost, overseeing the spiritual preparations that goes into our city invasions. My duties amidst others includes; intercession, creating prayer rotas which includes many nights of prayers ahead of our next city for Pentecost. I also work closely with the set man for Pentecost to ensure the smooth running and spiritual alignment of interests towards Pentecost. My burden is to see revival birthed in every city we visit for it does not take God eternity to do something eternal.",
+  },
+  {
+    id: "chidi-uma",
+    name: "Dr Chidi Uma",
+    role: "Pentecost Head of Music",
+    badge: "Head of Music",
+    responsibility: "Musical Direction · Team Preparation · Worship Alignment",
+    image: "/assets/dr-chidi-uma.jpeg",
+    bio: "I serve as the Head of Music, providing leadership and overseeing the musical preparation of the team. I ensure that there is effective musical coordination across Pentecost meetings. Working closely with the leadership and other departments, I seek to make sure that every musical expression is intentional, prepared and spiritually aligned. My mission is to raise a generation of worshippers who understand that music ministry is more than performance; it is an altar of service and an instrument for advancing God's Kingdom. You simply cannot take others to where you have not been to before. I desire to see lives transformed through music and sounds, and every gathering becoming an opportunity for people to have genuine encounters with God.",
+  },
 ];
 
 // Backwards-compatible export for any components relying on LEADERS list
@@ -198,12 +216,12 @@ export function LeadershipSection({
             </h3>
           </div>
           <p className="text-xs text-muted-foreground max-w-sm">
-            Overseeing strategy, publicity, creative direction, technology, and administration.
+            Overseeing strategy, publicity, creative direction, technology, administration, prayer, and music.
           </p>
         </div>
 
-        {/* 3. Five Departmental Leads Grid (items-start ensures expanding one bio does not affect others) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5 items-start">
+        {/* 3. Departmental Leads Grid (items-start ensures expanding one bio does not affect others) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 items-start">
           {DEPARTMENT_LEADS.map((lead, idx) => {
             const isExpanded = expandedLeaderId === lead.id;
 
